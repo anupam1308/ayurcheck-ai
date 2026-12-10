@@ -1,0 +1,1272 @@
+An updated review on
+phytochemistry and molecular
+targets of Withania somnifera (L.)
+Dunal (Ashwagandha)
+Arsalan Bashir1, Masarat Nabi  2, Nahida Tabassum  1*,
+Suhaib Afzal1 and Mehrose Ayoub1
+1Department of Pharmaceutical Sciences, University of Kashmir, Srinagar, Jammu and Kashmir, India,
+2Department of Environmental Science, University of Kashmir, Srinagar, Jammu and Kashmir, India
+Withania somnifera (L.) Dunal belongs to the nightshade family Solanaceae and is
+commonly known as Ashwagandha. It is pharmacologically a signiﬁcant medicinal
+plant of the Indian sub-continent, used in Ayurvedic and indigenous systems of
+medicine for more than 3,000 years. It is a rich reservoir of pharmaceutically
+bioactive constituents known as withanolides (a group of 300 naturally occurring
+C-28 steroidal lactones with an ergostane-based skeleton). Most of the biological
+activities of W. somnifera have been attributed to two key withanolides, namely,
+withaferin-A and withanolide-D. In addition, bioactive constituents such as
+withanosides, sitoindosides, steroidal lactones, and alkaloids are also present
+with a broad spectrum of therapeutic potential. Several research groups
+worldwide have discovered various molecular targets of W. somnifera, such as
+inhibiting the activation of nuclear factor kappa-B and promoting apoptosis of
+cancer cells. It also enhances dopaminergic D2 receptor activity (relief in
+Parkinson’s disease). The active principles such as sitoindosides VII-X and
+withaferin-A possess free radical properties. Withanolide-D increases the radio
+sensitivity of human cancer cells via inhibiting deoxyribonucleic acid (DNA)
+damage to non-homologous end-joining repair (NHEJ) pathways. Withanolide-
+V may serve as a potential inhibitor against the main protease (Mpro) of severe
+acute respiratory syndrome coronavirus 2 (SARS-CoV-2) to combat COVID. The
+molecular docking studies revealed that the withanolide-A inhibits acetyl-
+cholinesterase in the brain, which could be a potential drug to treat
+Alzheimer’s disease. Besides, withanolide-A reduces the expression of the
+N-methyl-D-aspartate (NMDA) receptor, which is responsible for memory loss
+in epileptic rats. This review demonstrates that W. somnifera is a rich source of
+withanolides and other bioactive constituents, which can be used as a safe drug for
+various chronic diseases due to the minimal side effects in various pre-clinical
+studies. These results are interesting and signify that more clinical trials should be
+conducted to prove the efﬁcacy and other potential therapeutic effects in human
+settings.
+KEYWORDS
+apoptosis, molecular targets, phytochemistry, withanolides, Withania somnifera (L.)
+Dunal, withaferin A
+OPEN ACCESS
+EDITED BY
+Nawab John Dar,
+The University of Texas Health Science
+Center at San Antonio, United States
+REVIEWED BY
+Niranjan Koirala,
+Gandaki Province Academy of Science
+and Technology, Nepal
+Muskan Gupta,
+University of Illinois at Chicago,
+United States
+*CORRESPONDENCE
+Nahida Tabassum,
+n.tabassum.uk@gmail.com
+SPECIALTY SECTION
+This article was submitted to
+Ethnopharmacology,
+a section of the journal
+Frontiers in Pharmacology
+RECEIVED 20 September 2022
+ACCEPTED 28 February 2023
+PUBLISHED 29 March 2023
+CITATION
+Bashir A, Nabi M, Tabassum N, Afzal S and
+Ayoub M (2023), An updated review on
+phytochemistry and molecular targets of
+Withania somnifera (L.)
+Dunal (Ashwagandha).
+Front. Pharmacol. 14:1049334.
+doi: 10.3389/fphar.2023.1049334
+COPYRIGHT
+© 2023 Bashir, Nabi, Tabassum, Afzal and
+Ayoub. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these terms.
+Frontiers in Pharmacology frontiersin.org01
+TYPE Review
+PUBLISHED 29 March 2023
+DOI 10.3389/fphar.2023.1049334
+Introduction
+Withania somnifera (L.) Dunal is an evergreen woody shrub,
+commonly known as Ashwagandha (Paul et al., 2021), that belongs
+to the Solanaceae family, which has 84 genera and over 3,000 species
+that are widespread across the world (Ghias et al., 2013). It is used
+extensively as an herbal drug in the Ayurvedic and Unani systems of
+medicine for the last 3,000 years (Ahmad and Dar, 2017; Behl et al.,
+2020). It grows abundantly in arid areas stretching from the
+Mediterranean across tropical Africa, South Africa, and the
+Canary and Cape Verde Islands, as well as Afghanistan,
+Baluchistan, Pakistan, Sri Lanka, China, Nepal, and India. It is
+grown in gardens in warmer parts of Europe and has emerged as a
+natural weed in South Australia and New South Wales (Paul et al.,
+2021). In India, it is mostly grown for its ﬂeshy roots, which contain
+a profusion of phytoconstituents with a multitude of therapeutic
+values. The plant is widespread in India’s arid areas, notably in
+Punjab, Gujarat, Uttar Pradesh, Maharashtra, West Bengal, and
+Rajasthan (Uddin et al., 2012). It has been used in traditional system
+of medicine as an anti-stress, narcotic, diuretic, combating anaemia,
+aphrodisiac, etc., for constipation, against worms, liver disease,
+leprosy, anti-inﬂammatory, cardiovascular problems, joint pain,
+antibacterial, nervous system disorders, arthritis, etc. (Behl et al.,
+2020; Saleem et al., 2020; Paul et al., 2021). Various pharmacological
+activities have been reported in W. somnifera, including anti-
+inﬂammatory, analgesic, anti-arthritic, hepatoprotective, anti-
+cancer, anti-epileptic, anti-Alzheimer, antiparkinson,
+cardioprotective, neuroprotective, anti-microbial, anti-fungal,
+anti-oxidant, immunomodulatory, anti-depressant, anti-diabetic,
+anti-platelet, ﬁbrinolytic, etc. (Ku et al., 2014; Kumar et al., 2015;
+Paul et al., 2021; Parihar, 2022a). The major bioactive compounds
+reported in W. somnifera are the steroidal lactones called
+withanolides, the most important ones that are responsible for
+various bioefﬁcacies are withaferin-A, withanolide-D, and
+withanone (Saleem et al., 2020; Paul et al., 2021). These bioactive
+compounds are known to impart the pharmacological effect by
+targeting different biomolecules in the living systems. They are
+potent antioxidants and quench free radicals and other reactive
+oxygen species (ROS) and inhibit free radical induced cell damage.
+These control the expression of various enzymes, receptors, and
+other regulatory proteins which are involved in the pathogenesis of
+various diseases by upregulation and downregulation of
+transcription factors which controls the production of these
+regulatory macromolecules (Patel et al., 2013; Saha et al., 2020;
+Xia et al., 2022). The present review aims to highlight the
+phytochemistry and molecular targets of W. somnifera.
+Phytochemistry
+The isolation and characterization of secondary plant
+metabolites are important for the development of new
+therapeutics to address various health conditions (Nabi et al.,
+2022). A large number of phytochemicals have been isolated and
+identiﬁed from W. somnifera using various chromatographic and
+spectroscopic analytical techniques such as column
+chromatography, gas chromatography-mass spectroscopy (GC-
+MS), liquid chromatography-mass spectroscopy (LC-MS), nuclear
+magnetic resonance (NMR), and X-Ray diffraction studies (Tong
+et al., 2011; Paul et al., 2021; Tewari et al., 2022). Various
+phytochemical studies have revealed the presence of different
+bioactive constituents from various parts of W. somnifera
+(Figure 1). Several preliminary phytochemical screenings
+indicated the presence of steroidal lactones, alkaloids, saponin,
+GRAPHICAL ABSTRACT
+Frontiers in Pharmacology frontiersin.org02
+Bashir et al. 10.3389/fphar.2023.1049334
+ﬂavonoids, tannin, starch, phenolic content, carbohydrate,
+withanolides, sitoindosides, anaferine, anahygrine, ß-sitosterol,
+chlorogenic acid, cysteine, cuscohygrine, pseudotropine,
+withanine, scopoletin, withananine, somniferinine, somniferiene,
+tropanol, 14-α-hydroxywithanone, and 6,7β-Epoxywithanon
+(Saleem et al., 2020). Power and Salway, (1911) isolated
+phytocompompouds viz., withaniol, somnirol, somnitol, withanic
+acid, phytosterol, ipuranol, and alkaloids (such as somniferine,
+somniferinine, withamine, withanmine, pseudowithamine, and
+withanaminine, etc.) from the alcoholic leaf and root extracts of
+W. somnifera.Theﬁrst withanolide isolated from W. somnifera
+was Withaferin-A by Lavie et al. (1965). Other withanolides
+present are Withanolide-A, Withanolide-E, Withanone, etc.,
+(Ali et al., 2015; Saleem et al., 2020). The methanolic leaf
+extract showed the existence of tisopelletierine, 3α-
+tigloyloxtropine, cuscohygrine, hentriacontane, visamine, etc.,
+(Afewerky et al., 2021) reducing sugars, ducitol, starch, iron,
+and some amino acids such as glutamic acid, cysteine,
+tryptophan, etc., (Alam et al., 2011). In addition, steroids like
+cholesterol, diosgenin, stigmastadien, sitoinosides VII-X (Bharti
+et al., 2016) have been reported in the plant. Matsuda et al. (2001)
+isolated seven new withanosides glycosides viz.,withanosides
+I-VII, and four known compounds such as withaferin A, 5α,20αF
+(R)-dihydroxy-6α,7α-epoxy-1-oxowitha-2,24-dienolide,
+physagulin D, and coagulin Q from the methanol root extract of
+W. somnifera. The bioactive compounds and their reported
+bioactivities are presented in Table 1.
+Molecular targets of W. somnifera
+The primary bioactive constituents present in W. somnifera are
+the steroidal lactones known as withanolides (withaferin A and
+withanolide D), which target different biomolecules in the living
+systems and are responsible for their diverse pharmacological
+activities (Paul et al., 2021). Various invivo and invitro studies
+have shown that these two compounds target enzymes like
+kinases, growth factors, transcription factors, receptors, and
+structural proteins (Sari et al., 2020; Tewari et al., 2022). These
+have proven therapeutic potential related to the central nervous
+system (CNS), cardiovascular system, cancer, and inﬂammatory and
+metabolic disorders (Dar et al., 2015). The root extract of W.
+somnifera has been reported to possess a potent inhibitory effect
+on inﬂammatory markers such as cytokines (IL-2 and IL-8) in
+mouse models (Khan et al., 2019). Withaferin A and Withanolide
+D from root extract inhibited the growth of cancer cells and
+increased their apoptosis by causing up and downregulation of
+many biomolecules, such as upregulation of caspases-3, etc.,
+which increases apoptosis in cancer cells (Ahmed et al., 2018).
+Withaferin A suppresses cancer via activating tumor suppressor
+proteins (Sari et al., 2020). They also can act by reducing the
+expression of estrogen receptors that bind to endogenous
+estrogen to inhibit the growth of cancer cells (Khazal et al.,
+2013). The root extract of W. somnifera has also been shown to
+mitigate memory loss in male rats by increasing reduced glutathione
+(GSH) levels through activation of glutathione biosynthesis in
+FIGURE 1
+Different compound classes of W. somnifera.
+Frontiers in Pharmacology frontiersin.org03
+Bashir et al. 10.3389/fphar.2023.1049334
+TABLE 1 Signiﬁcant bioactive compounds isolated from W. somnifera.
+Phytoconstituent Plant
+part
+used
+Compound structure Biological activity Model used References
+Withaferin-A Leaf
+ Neuroprotective,
+cardioprotective
+Invitro model: C6 glial
+cell line model
+Konar et al. (2011); Dar et al.
+(2015); Saleem et al. (2020)
+Invivo model: Swiss
+albino mice model
+Withanone Fruit
+ Anti-inﬂammatory Invitro model: LPS
+induced bone derived
+macrophages
+Dar et al. (2015);
+Purushotham et al. (2017);
+Saleem et al. (2020)
+Withanolide-A Root
+ Immunomodulatory Invivo model: BALB/c
+mice model
+Dar et al. (2015); Saleem
+et al. (2020)
+Withanolide-D Leaf
+ Anti-cancer Invivo model: tumor
+mice model
+Dar et al. (2015); Saleem
+et al. (2020)
+(Continued on following page)
+Frontiers in Pharmacology frontiersin.org04
+Bashir et al. 10.3389/fphar.2023.1049334
+TABLE 1 (Continued) Signiﬁcant bioactive compounds isolated from W. somnifera.
+Phytoconstituent Plant
+part
+used
+Compound structure Biological activity Model used References
+Withanolide-E Leaf
+ Anti-cancer Invitro model:
+pancreatic cancer cell
+lines
+Dar et al. (2015); Saleem
+et al. (2020)
+Withanolide-F Leaf
+ Anti-cancer Invitro model: colon
+cancer cell lines
+Dar et al. (2015); Seth et al.
+(2016); Saleem et al. (2020)
+Note: Chemical structures were drawn using Swiss ADME open-source website.
+FIGURE 2
+Anti-inﬂammatory mechanism of bioactive constituents of W. somnifera.
+Frontiers in Pharmacology frontiersin.org05
+Bashir et al. 10.3389/fphar.2023.1049334
+hippocampal cells showing some beneﬁt in Alzheimer’s disease
+(Baitharu et al., 2014). Different extracts and bioactive
+compounds of W. somnifera have enormous potential to target
+multiple biomolecules involved in the pathogenesis of various
+diseases, which are discussed in the following sections.
+Anti-inﬂammatory/antiarthritic/analgesic
+activity
+W. somnifera has been found to exhibit excellent anti-
+inﬂammatory activities in several invitro and invivo models (Paul
+et al., 2021; Figure 2). W. somnifera root extract has shown decreased
+mRNA expression of inﬂammatory cytokines such as interleukin 2
+(IL-2), interleukin 8 (IL-8), and tumor necrosis factor (TNF),
+whereas increased the mRNA expression of anti-inﬂammatory
+cytokine transforming growth factor (TGF) in a human
+keratinocyte cell line (HaCaT) (Sikandan et al., 2018; Parihar,
+2022b). Furthermore, Sikandan et al. (2018) evaluated the anti-
+inﬂammatory activity of the aqueous root extract of W. somnifera
+topically applied to the wounded skin of 7-week-old male C57BL/6J
+mice for 5 days at a concentration of 10 mg/mL. The results
+demonstrated inhibition of the pro-inﬂammatory cytokine TNF-α
+and increased anti-inﬂammatory cytokine TGF-β1 mRNA
+expression. In the wound-healing assay, the extract-treated skin
+showed a considerable decrease in the wound area and less immune
+cell aggregation than the control-treated skin. Withaferin-A is
+effective in treating various inﬂammatory conditions in diseases
+such as inﬂammation associated with arthritis, cystic ﬁbrosis, and
+inﬂammatory bowel disease by different mechanisms like inhibiting
+nuclear factor kappa B (NF-κB) activation, and inhibition of
+cyclooxygenase-2 (COX-2) generation. Withaferin-A has been
+shown to increase the expression of an osteoblast-speciﬁc
+transcription factor, which improves osteoblast differentiation
+and growth in menopausal osteoporosis and bone damage
+(Khedgikar et al., 2013; Kumar et al., 2015). Withaferin-A has
+been shown to reduce the cecal ligation and puncture (CLP)-
+induced endothelial protein C receptor (EPCR) shedding by
+reducing the expression and activity of tumor necrosis factor-α
+converting enzyme in mice (Ku et al., 2014; Dar et al., 2015). Both W.
+somnifera root extract and its bioactive compound (withaferin-A),
+downregulate the production of inﬂammatory mediators such as
+histamines, prostaglandins, and interlukins (Gupta and Singh, 2014;
+Kumar et al., 2015). The aqueous root extract of W. somnifera
+showed a transient chondroprotective effect on damaged human
+osteoarthritic cartilage by signiﬁcant and reproducible inhibition of
+the gelatinase activity of collagenase type-2 enzyme invitro models in
+which explants from osteoarthritis patients were used (Dar et al.,
+2015). The crude ethanolic extract of W. somnifera suppressed
+lipopolysaccharide (LPS) induced secretion of pro-inﬂammatory
+cytokines in synovial ﬂuid mononuclear cells from rheumatoid
+arthritis patients, possibly by inhibiting nuclear translocation of
+the transcription factor NF-κB(Dar et al., 2015). W. somnifera
+aqueous root extract decreased the production of pro-inﬂammatory
+cytokines mediated via inhibition of NF-κB activity in arthritic rats
+(Khan et al., 2019). By bringing the levels of ROS and
+metaloproteinase-8 in rats with collagen-induced arthritis back to
+normal, oral administration of W. somnifera aqueous root extract
+(300 mg/kg) reduced the transcription factors of arthritis in those
+animals (Khan et al., 2019; Saleem et al., 2020). The methanolic root
+extract of W. somnifera prolonged the morphine-induced analgesia
+by possibly involving activation of peroxisome proliferator-activated
+receptor γ in male Sprague rats because the antagonist of this nuclear
+receptor GW-9662 attenuates the morphine-induced analgesia (de
+Guglielmo et al., 2014; Orrù et al., 2014).
+Antiparkinson activity
+Parkinson’s disease (PD) has been associated with both
+mitochondrial dysfunction and oxidative stress. Oxidative stress
+affects dopaminergic neurons, cholinergic receptors, and several
+other structures implicated in neurodegeneration, triggering a chain
+of events that includes mitochondrial malfunction and
+neuroinﬂammation (Nabi and Tabassum, 2022). Leucine-Rich
+Repeat Kinase 2 (LRRK2), also known as dardarin (Domingos
+et al., 2019), is a large protein mutated in patients with familial
+PD, increased levels of this protein are associated with neuronal
+toxicity (Pérez-Carrión et al., 2022). It is stabilized by the chaperone
+heat shock protein 90 (Hsp90) and its co-chaperone Cdc37. The
+microglial cell line N9 treated with withaferin-A reduced cellular
+levels of LRRK2 in a concentration and time-dependent manner,
+disrupting the interaction between Hsp90, Cdc37, and LRRK2,
+which resulted in LRRK2 instability and downregulation.
+Furthermore, celastrol (an inhibitor of the Hsp90-Cdc37
+complex) reduced LRRK2 levels, while Withaferin-A increased
+LRRK2 clearance in the presence of celastrol (Narayan et al.,
+2015). 6-Hydroxy dopamine and 1-methyl-4-phenyl-
+1,2,3,6 tetrahydropyridine (MPTP) are used to evoke PD
+symptoms in animal models (Ferreira-Junior et al., 2019). Oral
+administration of ethanolic root extract of W. somnifera at a
+dose of 300 mg/kg/day improved gripping ability, motor
+movements, and increased dopamine levels in the striatum of
+male Wistar rats in the 6-hydroxy dopamine-induced model, as
+well as maneb and paraquat models, by quenching free radicals and
+thereby protecting the dopaminergic neurons. Increased levels of
+antioxidant enzymes such as glutathione peroxidase, catalase, and
+glutathione reductase were observed, whereas indications of
+oxidative stress such as lipid peroxidation and nitrite levels were
+decreased (Prakash et al., 2013). Likewise, Prakash et al. (2014)
+demonstrated that ethanolic root extract of W. somnifera at a dose of
+100 mg/kg for 9 weeks provided nigrostriatal dopaminergic
+neuroprotection against maneb and paraquat-induced
+Parkinsonism via modulation of oxidative stress, signiﬁcant
+improvements in canonical PD indicators for instance, impaired
+locomotor activity, improved pro-apoptotic state via reducing Bax
+and inducing Bcl-2 protein expression, decreased dopamine in the
+substantia nigra, decreased iNOS expression, and GFAP (a pro-
+inﬂammatory marker of astrocyte activation).
+Anti-cancer activity
+Cancer is characterized by uncontrolled cell proliferation, and
+existing chemotherapeutic therapies target various cell signalling
+pathways and have a direct cytotoxic effect on cells to suppress
+Frontiers in Pharmacology frontiersin.org06
+Bashir et al. 10.3389/fphar.2023.1049334
+cancer growth, but withdrawal symptoms limit their use (Amjad et al.,
+2021).W. somnifera has shown a positive safety proﬁle and remarkable
+anticancer potency in animal models (Palliyaguru et al., 2016).
+Withaferin-A induces apoptosis in cancer cells via mechanisms such
+as inhibiting the activation of NF-κB by preventing the TNF-induced
+activation of IκBkinaseßviaa thioalkylation sensitive redox
+mechanism, activation of tumor suppresser proteins such as
+p53 and pRB (Kumar et al., 2015; Sari et al., 2020). Withaferin-A
+has also been shown to upregulate death receptor-5 and transduces
+apoptosis signal, which results in programmed cell death of cancer cells
+(Um et al., 2012; Patel et al., 2013; Kumar et al., 2015). Withaferin-A
+increases Par-4 induction and p38 MAP kinase activation to induce
+programmed cell death in cancer cells (Patel et al., 2013; Kumar et al.,
+2015). On prostate cancer cells, withaferin-A arrests the G2/M phase
+cell cycle and prevents mitosis by upregulation of phosphorylated Wee-
+1, phosphorylated histone H3, p21, and aurora B targets (Roy et al.,
+2013; Kumar et al., 2015). Withaferin-A also possesses its apoptotic
+action on human colon cancer cells through inhibition of the Notch-1
+signalling pathway and down-regulating pro-survival pathways, such as
+Akt/NF-κB/Bcl-2 in three colon cancer cell lines (HCT-116, SW-480,
+and SW-620) (Koduru et al., 2010; Kumar et al., 2015; Tewari et al.,
+2022). It also induces apoptosis in human breast cancer cells through
+mechanisms such as inhibition of cell migration/invasion through
+downregulation of signal transducer and activator of transcription
+(STAT3) activity (Patel et al., 2013; Kumar et al., 2015; Tewari et al.,
+2022). Withaferin-A increases cytotoxicity in HepG2 (hepatocellular
+carcinoma) through upregulation of caspase-3, caspase-8, and caspase-
+9, which resulted in excessive programmed cell death (Ahmed et al.,
+2018; Tewari et al., 2022). Withaferin-A decreases cell survival in B cell
+lymphoma cell line by downregulation of heat shock protein 90
+(HSP90), as this protein stabilizes several proteins required for
+tumor growth (McKenna et al., 2015; Tewari et al., 2022). W.
+somnifera root extract reduced cell viability and G2/M phase cell
+cycle arrest in a prostate cell line (PC3) by downregulation of
+transcription factors, which resulted in decreased biosynthesis of IL-
+8 and COX-2 enzymes (Setty Balakrishnan et al., 2017; Tewari et al.,
+2022). Hahm and Singh (2013) used 2.5uM and 5uM dosages of
+Withaferin-A on MDA-MB-231 and MCF-7 human breast cancer cells.
+The study revealed the molecular intricacies governing Withaferin-A-
+mediated IAP dysregulation. Survivin and cIAP-2 mRNA levels were
+reduced by Withaferin-A treatment, although XIAP mRNA levels were
+only minimally affected. The stability of cIAP-2, XIAP, or Survivin
+mRNA was not altered, following treatment with withaferin-A, at least
+in the MDA-MB231 cell line. Khazal et al. (2013) used mammary
+carcinogen methylnitrosourea (MNU) to induce breast cancer in female
+Sprague-Dawley rats and reported that treatment with W. somnifera
+root extract at a dose of 150 mg/kg bw for 155 days decreased the
+number of tumours by 23% when compared to the control
+group. Withaferin-A via blocking IL-6-induced
+STAT3 phosphorylation caused concentration-dependent apoptotic
+cell death in Caki human renal cells (Um et al., 2012; Tewari et al.,
+2022).Inanotherstudy,withaferin-Ainducedapoptosisinrenal
+carcinoma cells mediated by endoplasmic reticulum stress, which
+upregulated the transcription factor CCAAT/enhancer-binding
+FIGURE 3
+Anticancer mechanism of bioactive constituents of W. somnifera.
+Frontiers in Pharmacology frontiersin.org07
+Bashir et al. 10.3389/fphar.2023.1049334
+protein homologous protein (CHOP) (Choi et al., 2011). The anti-
+cancer potential of bioconstituents of W. somniferais presented in
+Figure 3.
+Neuroprotective activity
+W. somnifera has proven to perform a neuroprotective role in
+various preclinical and clinical studies (Pandey et al., 2018; Paul
+et al., 2021; Figure 4). W. somnifera root extract downregulated NO
+production by interacting with nNOS, which inhibited the stress-
+induced NADPH-diaphorase activation by suppressing
+corticosterone release and activating choline acetyltransferase
+which increased the serotonin level in the hippocampus to
+inhibit NADPH-d in adult Swiss albino mice exposed to resistant
+stress (Bhatnagar et al., 2009). Another study performed on adult
+Swiss albino mice induced oxidative stress via ROS generation,
+reducing the antioxidant cell defence by depleting glutathione
+when exposed to lead nitrite. The administration of
+hydroalcoholic root extract of W. somnifera at doses 200 mg/kg/
+day and 500 mg/kg/day for 6 weeks increased the brain antioxidant
+enzymes like superoxide dismutase, choloamphenicol
+acetyltransferase, glutathione s-transferase by scavenging ROS,
+which contributes to the protective effect of W. somnifera
+(Sharma et al., 2011). The neuroprotective potential of W.
+somnifera has also been proved by exposing C6 cells to lead
+nitrite by balancing glial ﬁbrillary acidic protein (GFAP)
+expression, heat shock protein (HSP70), and neural cell adhesion
+molecule (NCAM) expression, the unbalance of the same results in
+neurodegeneration (Kumar et al., 2014). Konar et al. (2011) treated
+neuronal and glial cell lines IMR32 and C6 with scopolamine, which
+resulted in the downregulation of brain-derived neurotrophic factor
+(BDNF) and glial ﬁbrillary acidic protein (GFAP). Both are
+signiﬁcant for neuronal and glial cells normal growth and
+upregulation of oxidative stress ROS markers. Withanone
+upregulated the production of the former and downregulation of
+the latter. Similarly, Swiss albino mice treated with W. somnifera leaf
+extract at a dosage of 100–300 mg/kg/day exhibited an increase in
+brain-derived neurotrophic factor (BDNF) and glial ﬁbrillary acidic
+protein (GFAP), both of which are downregulated when treated with
+scopolamine alone, indicating brain injury. Kataria et al. (2012)
+evaluated the neuroprotective effect of the aqueous leaf extract of W.
+somnifera using rat glioma (C6) and human neuroblastoma (IMR0-
+32) cell lines. The MTT assay was used to assess cell viability and
+immunocytoﬂuoroscence and Western blot techniques were used to
+check levels of HSP70. The results demonstrated that the extract
+FIGURE 4
+Neuroprotective mechanism of bioactive constituents of W. somnifera.
+Frontiers in Pharmacology frontiersin.org08
+Bashir et al. 10.3389/fphar.2023.1049334
+protected the retinoic acid, differentiated rat glioma, and human
+neuroblastoma cells against glutamate-induced toxicity
+characterized by neuronal cell death and an increase in stress
+protein HSP70. Baitharu et al. (2014) exposed male Sprague
+Dawley rats to hypoxia at high altitudes (25,000 ft), which
+resulted in hippocampal neurodegeneration owing to the
+formation of free radicals due to low oxygen levels and weakened
+the antioxidant enzyme system. Administration of Withanolide A at
+a dosage of 10 μmol/kg BW before 21 days of pre-exposure and
+during 7 days of exposure to hypoxia increased glutathione levels in
+neuronal cells by up-regulating enzymes for glutathione
+biosynthesis and gamma-glutamyl cysteinyl ligase via the
+Nrf2 pathway in a corticosterone dependent manner.
+Anti-epileptic activity
+W. somnifera and its bioactive constituents such as withanolides
+investigated via various in-vitro and in-vivo models proved to be
+effective in reducing epileptic seizures through many mechanisms
+(Kumar et al., 2015; Anju et al., 2018). W. somnifera extracts and
+withanolides have been shown to increase the seizure threshold in
+the brain in pentylenetetrazol-induced seizures with co-
+administration of a sub-protective dose of GABA or diazepam
+and the mechanism involved was GABAergic modulation
+(Kumar et al., 2015). Oral administration of W. somnifera root
+extract and withanolide-A at doses of 100 mg/kg/day and
+10 mol/kg/day for 15 days restored spatial memory deﬁcit in
+male Wistar rats with epilepsy induced by pilocarpine via
+inhibiting oxidative stress-induced alteration in glutamergic
+transmission in the brain by reducing N-methyl-D-aspartate
+(NMDA) receptor expression. Furthermore, in a pilocarpine-
+induced epilepsy model, suppressing the -Amino-3-hydroxy-5-
+methyl-4-isoxazolepropionic acid receptor (AMPA receptor)
+expression improved motor learning (Soman et al., 2012).
+Similarly, Anju et al. (2018) investigated W. somnifera root
+extract and Withanolide-A for 15 days in male Wistar rats at
+dosages of 100 mg/kg/day and 10 mol/kg/day for inhibiting
+elevated muscarinic receptor activation in temporal lobe epilepsy,
+which causes oxidative stress and disrupted cell signalling. The
+treatment signiﬁcantly restored the impaired muscarinic receptor
+activation and oxidative stress and regulated cellular signalling,
+resulting in a lower prevalence of seizures as compared to the
+control group.
+Anti-Alzheimer activity
+W. somnifera root extract and its active principles have shown
+promising results in the treatment of Alzheimer’s diseases in many
+invivo and invitro studies by altering different pathological processes
+like accumulation of amyloid beta plaques in the brain, increased
+muscarinic receptor binding afﬁnity, etc. (Jayaprakasam et al., 2010;
+Grover et al., 2012; Barua et al., 2020; Das et al., 2021). The root
+extract has been shown to block Aβ production, decreasing
+apoptotic cell death of neurons through the migration of nuclear
+factor erythroid 2-related factor 2 (Nrf2) to the nucleus (Farooqui
+et al., 2018; Das et al., 2021). It is a transcription factor that regulates
+the activity of antioxidant enzymes and protects the cells against
+oxidative damage (Saha et al., 2020). The transcription factor
+increases the expression of the neuroprotective enzyme heme
+oxygenase-1 (Farooqui et al., 2018; Das et al., 2021). Withaferin-
+A has been shown to inhibit the heat shock protein 90 (Hsp90) and
+induce heat shock protein 70 & 27 (Hsp27 & Hsp27), whereas the
+former causes aggregation of τ protein, which is the hallmark of
+Alzheimer’s disease, the latter has a protective role because these
+inhibit the oligomerization of amyloid-beta in mouse and drosophila
+larval model of Alzheimer’s disease (Sinadinos et al., 2013; Blair
+et al., 2014; Das et al., 2021). The thioﬂavin T ﬂuorescence assay
+revealed that withaferin-A reduced the production of Aβ, possibly
+by increasing a-secretase expression and decreasing ß-secretase
+expression. Whereas a-secretase prevents the formation of Aβ by
+cleaving the amyloid precursor protein (APP) within the domain,
+the ß and ? secretase act through sequential cleavage to produce Aβ.
+It also increased insulin-degrading enzyme (IDE) production, which
+causes the degradation of Aβ (Kuboyama et al., 2014; Fan et al., 2020;
+Das et al., 2021). In an invitro study, it has been found to inhibit
+AChE obtained from electric eels and enhance choline
+acetyltransferase (ChAT) levels in rats (Behl et al., 2020). These
+two actions of withaferin-A could lead to increased cholinergic
+transmission in certain areas of the brain, like the basal ganglia and
+cerebral cortex, which can lead to improved cognitive function by
+enhancing the binding of acetylcholine to muscarinic M1 receptor.
+Also, it has been reported that there was no effect on GABAA,
+NMDA, glutamate, and benzodiazepine receptors limiting the side
+effects (Das et al., 2021). In Alzheimer’s disease, the NF-κB pathway
+blocks the phagocytosis of Aβ ﬁbrils, which leads to the
+accumulation of Aβ ﬁbrils and neuroinﬂammation in the brain
+(Heneka et al., 2013). Withaferin-A has been shown to inhibit the
+activation of NF-κB by stopping phosphorylation of NF-κBby
+inhibiting stimulation of IκB kinase. It also inhibited the
+activation of NF-κB by attacking the catalytic site of IκB kinase
+and preventing neuroinﬂammation (Rahman et al., 2020).
+Hepatoprotective activity
+Several studies have shown the hepatoprotective potential of
+W. somnifera and its bioactive constituents (Malik et al., 2013;
+Devkar et al., 2016; Palliyaguru et al., 2016; Sayed et al., 2019;
+Saleem et al., 2020). Withaferin-A has been reported to diminish
+the D-galactosamine/lipopolysaccharide-induced acute liver
+failure in wild type mice by inhibiting the activation of
+macrophages. The compound improved GalN/LPS-induced
+hepatotoxicity by targeting macrophage partially dependent on
+NLRP3 antagonism, while largely independent of
+NRF2 signaling, autophagy induction, and hepatic
+AMPKα1andIκκB(Xia et al., 2021; Xia et al., 2022). Malik
+et al. (2013) studied hepatoprotective activity of aqueous root
+extract of W. somnifera at a dose of 500 mg/kg bw for 28 days
+against paracetamol (500 mg/kg bw) induced hepatotoxcity in
+female Swiss albino mice. The study revealed signiﬁcant
+improvement in liver marker enzymes such as AST, ALP,
+ALT, bilirubin and increased GSH levels compared to control
+(0.9% NaCl). In another study, Withaferin-A has shown to
+protect the liver against bromobenzene-induced liver injury in
+Frontiers in Pharmacology frontiersin.org09
+Bashir et al. 10.3389/fphar.2023.1049334
+mice by increasing the levels of mitochondrial enzymes, which
+act as antioxidants by balancing the expression of Bax/Bcl-2 in
+the liver (Vedi et al., 2014; Vedi and Sabina, 2016). It has also
+been shown to inhibit the EMT (epithelial-mesenchymal
+transition) process, which plays a central role in liver ﬁbrosis
+by inhibiting the expression of some enzymes like
+metallopeptidase inhibitor 1 (TIMP1), lysyl oxidase homolog 2
+(LOXL2), matrix metalloproteinase-2 (MMP2) which enhances
+the expression of cadherin-1 (CDH1) leading to the reversal of
+EMT (Zhao et al., 2016; Sayed et al., 2019; Xia et al., 2022). Both
+withaferin-A and withanone decreased the synthesis of
+inﬂammatory cytokines viz., TNFa and IL6 in LPS-induced
+bone-derived macrophages (Purushotham et al., 2017).
+Further, Withaferin-A inhibited the mitogen-activated protein
+kinases, including ERK, JNK, and NFkB activation, whereas
+withanone only regulated the ERK and JNK signalling
+pathways. All these kinases and pathways play a signiﬁcant
+role in systemic inﬂammation, including liver (Xia et al., 2022).
+Cardioprotective activity
+W. somnifera has cardioprotective and cardiotonic properties
+and is used traditionally for cardiovascular diseases (John, 2014).
+Various studies on the plant and its bioactive compounds using
+animal models have proved cardioprotective and cardiotonic effects
+(Paul et al., 2021). Both W. somnifera extract and withaferin-A have
+shown cardioprotective effects in Wistar rats and mice at doses of
+40 mg/kg and 1 mg/kg, respectively. In LAD coronary ligation
+method and reperfusion-induced myocardial injury by decreasing
+the apoptotic cell death by up-regulating BCl-2 (anti-apoptotic
+protein) and down-regulating the Bax (pro-apoptotic protein)
+and thereby reducing the infarct size in the myocardium
+(Mohanty et al., 2008). A study by Reuland et al. (2013) on
+cultured HL-1 cardiomyocytes using an herbal formulation
+containing W. somnifera (0–100 μg/mL) reduced the oxidative
+damage caused by doxorubicin to these cells by activating
+transcription factor Nrf-2, which stimulates phase-2
+detoxiﬁcation enzymes which act as antioxidants by scavenging
+free radicals (Paul et al., 2021). Withaferin-A showed anti-platelet
+and proﬁbrinolytic effects in post-myocardial infarction in normal
+human plasma by measuring activated partial thromboplastin-time
+(aPTT) and prothrombin time (PT). Also, TNF-α stimulated human
+umbilical vein endothelial cells (HUVECs) and inhibited the
+synthesis of plasminogen activator inhibitor type 1 (PAI-1) with
+no direct effect on tissue plasminogen activator (tPA), thereby
+reducing the PAI-1/t-PA ratio which can exert the ﬁbrinolytic
+effects (Ku et al., 2014; Paul et al., 2021). Mohanty et al. (2004)
+evaluated the cardioprotective potential of hydro-alcoholic extract of
+W. somnifera at doses of 25, 50, and 100 mg/kg for 28 days in Wistar
+albino male rats. A signiﬁcant decrease in glutathione (p < 0.05),
+activities of superoxide dismutase, catalase, creatinine
+phosphokinase, lactate dehydrogenase (p < 0.01), and an increase
+in lipid peroxidation marker malonyldialdehyde level (p < 0.01) was
+observed in the hearts of isoproterenol control group rats. The
+histopathological analysis showed myocardial damage. The
+increased endogenous antioxidants, maintenance of the
+myocardial antioxidant status, and signiﬁcant restoration of
+altered haemodynamic parameters may contribute to its
+cardioprotective activity. Guo et al. (2019) evaluated
+cardioprotective potential at two different doses of withaferin-A
+in wild-type and AMP-activated protein kinase domain negative
+(AMPK-DN) transgenic mice. A low dose of 1 mg/kg exerted a
+cardioprotective effect via up-regulating the AMP-activated protein
+kinase level and decreased the activation of caspase 9 in wild mice,
+which led to improved cardiac function and reduced infarct size by
+inhibiting the apoptotic effect of caspase 9, whereas, this protective
+effect was absent in transgenic mice.
+Cognition enhancing activity
+Several pre-clinical and clinical studies have shown that W.
+somnifera enhances the cognitive function in individuals with
+neurodegenerative disorders, anxiety induced cognitive
+dysfunction, etc. (Dar and Muzamil, 2020; Ng et al., 2020;
+Zahiruddin et al., 2020). A dosage of 100 mg/kg/day of W.
+somnifera root extract indicated protection against Propoxur-
+induced memory loss and reductions in brain and blood
+cholinesterase activity in male Wistar rats (Yadav et al., 2010). In
+a study involving Swiss albino mice, 21-day oral treatment of W.
+somnifera root extract at a dose of 100 mg/kg/day was able to protect
+the brain against cognitive dysfunction induced by bisphenol and
+exerted this effect via direct scavenging of ROS and by modulating
+the activity of antioxidant enzymes like catalase and SOD. It was also
+able to upregulate the NMDA receptor activity, which was
+downregulated by the bisphenol, the downregulation of the
+NMDA receptor plays a crucial role in cognitive impairment
+(Birla et al., 2019). Reduced acetylcholinesterase activity has been
+implicated in memory loss and cognitive dysfunction.
+Antiviral activity against SARS-CoV-2
+Various insilico studies have shown that bioactive compounds
+present in the plant have been shown to target a few enzymes and the
+main spike protein of the virus via which it attaches with the host
+ACE2 receptor and enters the cell (Parihar, 2022a). Withanoside and
+Somniferine have been shown by molecular docking and dynamic
+stimulation to exhibit a high binding afﬁnity for SARS-CoV-2 main
+protease enzyme (Mpro) with high binding afﬁnity and have
+therapeutic potential against COVID-19 (Shree et al., 2022).
+Withanoside-V and Withanoside-X by docking studies have been
+shown to possess a strong binding afﬁnity for viral S-glycoprotein
+which is responsible for the attachment to human ACE2 receptor,
+highlighting further therapeutic potential against the disease
+(Chikhale et al., 2021). However, more elaborate invitro and
+invivo studies are needed to investigate the extracts and bioactive
+compounds of W. somnifera and their mode of action against the
+SARS-CoV-2 virus.
+Pharmacokinetics of W. somnifera
+Different studies have reported the pharmacokinetic parameters
+of W. somnifera root extracts and the bioactive compounds present
+Frontiers in Pharmacology frontiersin.org10
+Bashir et al. 10.3389/fphar.2023.1049334
+in them. Gupta et al. (2022) evaluated the pharmacokinetic
+parameters of Withaferin-A in female BALB/c mice using a
+validated LC-MS/MS method by giving a single dose of
+Withaferin-A orally to one set of mice and i. v to another
+group. Maximum plasma concentration (Cmax) was found to be
+3,996.90 ± 557.6 ng/mL i. v. and 141.7 ± 16.8 ng/mL orally. Tmax
+(Time taken to achieve maximum plasma concentration was found
+to be 0.5 h when the dose was given orally. The oral bioavailability
+was found to be 1.8%. Insilico studies by Dai et al. (2019) suggested
+that the low bioavailability may be due to the extensive ﬁrst pass
+metabolism by liver enzymes. Patil et al. (2013) carried out a study
+on the pharmacokinetic parameters of Withaferin-A and
+Withanolide A and evaluated the oral administration of an
+aqueous extract of W. somnifera at a dose of 1,000 mg/kg of
+body weight to Swiss albino mice via HPLC-MS/MS method.
+Maximum plasma concentration of Withaferin-A and
+Withanolide A was found to be 16.69 ± 4.02 ng/mL and 26.59 ±
+4.47 ng/mL at Tmax of 10 and 20 min, respectively, suggesting rapid
+absorption of these bioactive compounds.
+Clinical trials of W. somnifera
+With its widespread use all over the world, it has become
+necessary to scientiﬁcally evaluate all the claimed uses of the root
+extracts of the herb and other formulations used in the traditional
+systems of medicine. Many clinical trials have been done to evaluate
+the efﬁcacy of the herb in relation to human consumption (Tandon
+and Yadav, 2020; Table 2). In a randomized, double-blind controlled
+study standardized root extract of herb in a dose of 1 gm/day for
+12 weeks showed a reduction in positive and negative symptoms in
+schizophrenia as compared to a placebo (Chengappa et al., 2018). In
+another study anxiety and depression associated with schizophrenia
+were improved with 1 gm/day of standardized extract of the root
+compared to a placebo in the 12-week study on 66 patients (Gannon
+et al., 2019). The aqueous root extract of 600 mg/day for 8 weeks in a
+double-blind randomized controlled trial in a hospital setting
+resulted in normalization of TSH, T3, and T4 in sub-clinical
+thyroid patients against a placebo (Sharma et al., 2018). In a
+triple-blind randomized control trial in 100 patients with
+idiopathic infertility and oligospermia administration of capsules
+containing dried root powder of the herb 5 gm/day was given to one
+group of patients and the other group received pentoxifylline
+800 mg/day for 90 days, both groups showed a signiﬁcant
+increase in sperm count and motility and no adverse effect was
+reported except nausea and epigastric pain in 1 patient, so W.
+somnifera can be an alternative to pentoxifylline in treating male
+infertility with good safety proﬁle (Nasimi Doost Azgomi et al.,
+2018). In a randomized double-blind controlled study involving
+66 patients with diabetes mellitus already on metformin therapy
+received either 250 mg or 500 mg of the aqueous root extract or
+placebo as an add-on therapy to metformin for 12 weeks. W.
+somnifera group showed signiﬁcant improvement in HbA1c
+levels, total cholesterol, triglycerides, and LDL, biomarkers of
+oxidative stress and systemic inﬂammation were also improved
+compared to a placebo (Usharani et al., 2014). In another clinical
+trial, the efﬁcacy of W. somnifera root extract in chronic stress in
+64 patients was done against a placebo for a period of 60 days. In this
+double-blind randomized controlled placebo trial standardized root
+extract was given in a dose of 300 mg twice daily in the form of a
+capsule to one group of patients and a placebo was given to another
+group. The herb-treated group showed a signiﬁcant reduction in
+perceived stress score of 44% reduction as compared to only 5.5% in
+the placebo group, serum cortisol levels were also reduced as
+compared to the placebo (Chandrasekhar et al., 2012).
+Future prospects
+W. somnifera is one of the most extensively used medicinal
+plants in the traditional Indian System of Medicine for a plethora of
+diseases, and the claims for its efﬁcacy as a multifaceted therapeutic
+agent to ameliorate a broad spectrum of clinical illnesses are
+unanimously positive. Various W. somnifera extracts have been
+widely analyzed in pre-clinical invitro and invivo models, suggesting
+potential molecular targets of W. somnifera as well as its efﬁcacy in
+TABLE 2 Efﬁcacy and adverse effects of root extracts of W. somnifera in some clinical trials.
+Type of formulation and
+dose
+Pathophysiological
+condition
+Efﬁcacy Adverse effects References
+Aqueous root extract (300 mg twice
+daily in capsule dosage form
+Chronic stress Reduction in cortisol level and
+improvement in PSS
+No effect on vital signs of the body
+and mild hyperacidity in 2 subjects
+out of 52
+Choudhary et al.
+(2017a)
+Aqueous root extract (300 mg twice
+daily in capsule dosage form)
+Insomnia Improvement in sleep onset
+latency and total sleep time
+No adverse effect reported by any
+subject
+Langade et al. (2019)
+Branded root extract (1 gm/day in
+capsule dosage form
+Schizophrenia Signiﬁcant reduction in positive
+and negative symptoms
+Mild to moderate GI effects,
+headache, dry mouthetc.
+Chengappa et al.
+(2018)
+100% aqueous root extract (300 mg
+twice daily in capsule dosage form)
+Cognitive impairment Improvement in memory as seen
+on different memory tests and
+scales
+No adverse effects reported Choudhary et al.
+(2017b)
+Aqueous root extract (600 mg/day in
+capsule form
+Sub-clinical hypothyroidism Normalization of serum TSH, T3,
+and T4
+Cough and headache in 1 subject Sharma et al. (2018)
+Dried root powder (5 gm/day in
+capsule form)
+Idiopathic infertility and
+oligospermia
+Improvement in sperm count,
+motility, and morphology
+Nausea and stomach pain in 1 subject Nasimi Doost
+Azgomi et al. (2018)
+Frontiers in Pharmacology frontiersin.org11
+Bashir et al. 10.3389/fphar.2023.1049334
+alleviating a wide range of human ailments. Several invitro and
+invivo studies such as anti-inﬂammatory, antiarthritic, analgesic,
+antiparkinson, anticancer, anti-Alzheimer, anti-epileptic,
+neuroprotective, cardioprotective, hepatoprotective, antiviral, etc.,
+are promising. However, there are inadequate clinically proven
+studies to validate the broad therapeutic use of its active
+principles, rather there is a gap in results pertaining to various
+human diseases that could be addressed by developing a well-
+regulated larger group of studies to investigate the effect of this
+promising therapeutic candidate.
+Limitations
+W. somnifera has excellent therapeutic potential, but all of the
+studies that have evaluated its potential have been pre-clinical. Thus,
+limiting its use in allopathic medicine and thereby preventing it to
+extrapolate to human settings unless undertaken clinically on a
+broad scale involving a large number of participants. Therefore,
+extensive clinical investigations are required to uncover the
+constraints in pharmacodynamics.
+Conclusion
+The bioactive compounds present inW. somnifera, such as
+withanolides possess potential therapeutic agents against many
+disorders of CNS, cyclical vomiting syndrome (CVS),
+inﬂammatory disorders, and liver diseases as they target various
+biomolecules in living systems which play a major role in these
+disorders and have proven beneﬁt in animal models of disease.
+Withanolides such as withaferin-A target multiple pathways of
+inﬂammation, cancer, neurodegenerative disorders, etc. However,
+more clinical trials need to be performed against different forms of
+cancer and other copious health conditions. The low incidence of
+side effects of W. somnifera makes it the safer choice for its use
+against various human ailments, but further studies on human
+subjects are necessary. The proven safety proﬁle of this plant
+species makes the bioactive compounds potential candidates for
+clinical trials.
+Author contributions
+AB, SA, and MA: Drafting of manuscript. MN and AB: Writing
+the manuscript. MN and NT: Reviewing and editing the manuscript.
+All the authors read and approved the ﬁnal manuscript.
+Conﬂict of interest
+The authors declare that the research was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+Publisher’s note
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their afﬁliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+References
+Afewerky, H. K., Ayodeji, A. E., Tiamiyu, B. B., Orege, J. I., Okeke, E. S., Oyejobi, A.
+O., et al. (2021). Critical review of the Withania somnifera (L.) Dunal: Ethnobotany,
+pharmacological efﬁcacy, and commercialization signiﬁcance in Africa. Bull. Natl. Res.
+Centre 45 (1), 176. doi:10.1186/s42269-021-00635-6
+Ahmad, M., and Dar, N. J. (2017). “Withania somnifera: Ethnobotany, pharmacology,
+and therapeutic functions,” in Sustained energy for enhanced human functions and
+activity (Academic Press), 137–154. doi:10.1016/B978-0-12-805413-0.00008-9
+Ahmed, W., Mofed, D., Zekri, A. R., El-Sayed, N., Rahouma, M., and Sabet, S. (2018).
+Antioxidant activity and apoptotic induction as mechanisms of action of Withania
+somnifera (Ashwagandha) against a hepatocellular carcinoma cell line. J. Int. Med. Res.
+46 (4), 1358–1369. doi:10.1177/0300060517752022
+Alam, N., Hossain, M., Khalil, M. I., Moniruzzaman, M., Sulaiman, S. A., and Gan, S.
+H. (2011). High catechin concentrations detected in Withania somnifera
+(ashwagandha) by high performance liquid chromatography analysis. BMC
+Complementary Altern. Med. 11 (1), 65. doi:10.1186/1472-6882-11-65
+Ali, A., Maher, S., Khan, S. A., Chaudhary, M. I., and Musharraf, S. G. (2015).
+Sensitive quantiﬁcation of six steroidal lactones in Withania coagulans extract by
+UHPLC electrospray tandem mass spectrometry. Steroids 104, 176–181. doi:10.1016/j.
+steroids.2015.09.011
+Amjad, M. T., Chidharla, A., and Kasi, A. (2021). “Cancer chemotherapy,” in
+StatPearls (Tampa, FL: StatPearls Publishing). [Internet].
+Anju, T. R., Smijin, S., Jobin, M., and Paulose, C. S. (2018). Altered muscarinic
+receptor expression in the cerebral cortex of epileptic rats: Restorative role of Withania
+somnifera. Biochem. Cell Biol. 96 (4), 433–440. doi:10.1139/bcb-2017-0198
+Baitharu, I., Jain, V., Deep, S. N., Shroff, S., Sahu, J. K., Naik, P. K., et al. (2014).
+Withanolide A prevents neurodegeneration by modulating hippocampal glutathione
+biosynthesis during hypoxia. PLOS ONE 9 (10), e105311. doi:10.1371/journal.pone.
+0105311
+Barua, N., Ibn Aziz, M. A. I., Tareq, A. M., Sayeed, M. A., Alam, N., Alam, N. U., et al.
+(2020). Invivo and invitro evaluation of pharmacological activities of Adenia trilobata
+(Roxb.). Biochem. Biophysics Rep. 23, 100772. doi:10.1016/j.bbrep.2020.100772
+Behl, T., Sharma, A., Sharma, L., Sehgal, A., Zengin, G., Brata, R., et al. (2020).
+Exploring the multifaceted therapeutic potential of withaferin A and its derivatives.
+Biomedicines 8 (12), 571. doi:10.3390/biomedicines8120571
+Bharti, V. K., Malik, J. K., and Gupta, R. C. (2016). Ashwagandha: multiple health
+beneﬁts. Nutraceuticals,717–733.
+Bhatnagar, M., Sharma, D., and Salvi, M. (2009). Neuroprotective effects of Withania
+somnifera dunal.: A possible mechanism. Neurochemical Research 34 (11), 1975–1983.
+doi:10.1007/s11064-009-9987-7
+Birla, H., Keswani, C., Rai, S. N., Singh, S. S., Zahra, W., Dilnashin, H., et al. (2019).
+Neuroprotective effects of Withania somnifera in BPA induced-cognitive dysfunction
+and oxidative stress in mice. Behav. Brain Funct. 15 (1), 9. doi:10.1186/s12993-019-
+0160-4
+Blair, L. J., Sabbagh, J. J., and Dickey, C. A. (2014). Targeting Hsp90 and its co-
+chaperones to treat Alzheimer’s disease. Expert Opin. Ther. Targets 18 (10), 1219–1232.
+doi:10.1517/14728222.2014.943185
+Chandrasekhar, K., Kapoor, J., and Anishetty, S. (2012). A prospective, randomized
+double-blind, placebo-controlled study of safety and efﬁcacy of a high-concentration
+full-spectrum extract of ashwagandha root in reducing stress and anxiety in adults.
+Indian J. Psychol. Med. 34 (3), 255–262. doi:10.4103/0253-7176.106022
+Chengappa, K. N. R., Brar, J. S., Gannon, J. M., and Schlicht, P. J. (2018). Adjunctive
+use of a standardized extract of Withania somnifera (ashwagandha) to treat symptom
+exacerbation in schizophrenia: A randomized, double-blind, placebo-controlled study.
+J. Clin. Psychiatry 79 (5), 17m11826. doi:10.4088/JCP.17m11826
+Chikhale, R. V., Gurav, S. S., Patil, R. B., Sinha, S. K., Prasad, S. K., Shakya, A., et al.
+(2021). Sars-cov-2 host entry and replication inhibitors from Indian ginseng: An in-
+Frontiers in Pharmacology frontiersin.org12
+Bashir et al. 10.3389/fphar.2023.1049334
+silico approach. J. Biomol. Struct. Dyn. 39 (12), 4510–4521. doi:10.1080/07391102.2020.
+1778539
+Choi, M. J., Park, E. J., Min, K. J., Park, J. W., and Kwon, T. K. (2011). Endoplasmic
+reticulum stress mediates withaferin A-induced apoptosis in human renal carcinoma
+cells. Toxicol. Invit. 25 (3), 692–698. doi:10.1016/j.tiv.2011.01.010
+Choudhary, D., Bhattacharyya, S., and Bose, S. (2017b). Efﬁcacy and safety of
+ashwagandha (Withania somnifera (L.) dunal) root extract in improving memory
+and cognitive functions. J. Diet. Suppl. 14 (6), 599–612. doi:10.1080/19390211.2017.
+1284970
+Choudhary, D., Bhattacharyya, S., and Joshi, K. (2017a). Body weight management in
+adults under chronic stress through treatment with ashwagandha root extract: A
+double-blind, randomized, placebo-controlled trial. J. Evidence-Based
+Complementary Altern. Med. 22 (1), 96–106. doi:10.1177/2156587216641830
+Dai, T., Jiang, W., Guo, Z., Wang, Z., Huang, M., Zhong, G., et al. (2019). Studies on
+oral bioavailability and ﬁrst-pass metabolism of withaferin A in rats using LC–MS/MS
+and Q-TRAP. Biomed. Chromatogr. 33 (9), e4573. doi:10.1002/bmc.4573
+Dar, N. J., Hamid, A., and Ahmad, M. (2015). Pharmacologic overview of Withania
+somnifera, the Indian ginseng. Cell. Mol. Life Sci. 72 (23), 4445–4460. doi:10.1007/
+s00018-015-2012-1
+Dar, N. J., and Muzamil, N. (2020). Neurodegenerative diseases and Withania
+somnifera (L.): An update. J. Ethnopharmacol. 256, 112769. doi:10.1016/j.jep.2020.
+112769
+Das, R., Rauf, A., Akhter, S., Islam, M. N., Emran, T. B., Mitra, S., et al. (2021). Role of
+withaferin A and its derivatives in the management of Alzheimer’s disease: Recent
+trends and future perspectives. Molecules 26 (12), 3696. doi:10.3390/molecules26123696
+De Guglielmo, G., Kallupi, M., Scuppa, G., Stopponi, S., Demopulos, G., Gaitanaris,
+G., et al. (2014). Analgesic tolerance to morphine is regulated by PPAR γ. Br.
+J. Pharmacol. 171 (23), 5407–5416. doi:10.1111/bph.12851
+Devkar, S. T., Kandhare, A. D., Zanwar, A. A., Jagtap, S. D., Katyare, S. S., Bodhankar,
+S. L., et al. (2016). Hepatoprotective effect of withanolide-rich fraction in
+acetaminophen-intoxicated rat: Decisive role of TNF-α,IL-1β, COX-II and iNOS.
+Pharm. Biol. 54 (11), 2394–2403. doi:10.3109/13880209.2016.1157193
+Domingos, S., Duarte, T., Saraiva, L., Guedes, R. C., and Moreira, R. (2019). Targeting
+leucine-rich repeat kinase 2 (LRRK2) for the treatment of Parkinson’s disease. Future
+Med. Chem. 11 (15), 1953–1977. doi:10.4155/fmc-2018-0484
+Fan, L., Mao, C., Hu, X., Zhang, S., Yang, Z., Hu, Z., et al. (2020). New insights into the
+pathogenesis of Alzheimer’s disease. Front. Neurology 10, 1312. doi:10.3389/fneur.2019.
+01312
+Farooqui, A. A., Farooqui, T., Madan, A., Ong, J. H. J., and Ong, W. Y. (2018).
+Ayurvedic medicine for the treatment of dementia: Mechanistic aspects. Evidence-Based
+Complementary Altern. Med. eCAM 2018, 2481076. doi:10.1155/2018/2481076
+Ferreira-Junior, N. C., Campos, A. C., Guimaraes, F. S., Del-Bel, E., Zimmermann, P.
+M. D. R., Brum Junior, L., et al. (2019). Biological bases for a possible effect of
+cannabidiol in Parkinson’s disease. Braz. J. Psychiatry 42, 218–224. doi:10.1590/
+1516-4446-2019-0460
+Gannon, J. M., Brar, J., Rai, A., and Chengappa, K. N. R. (2019). Effects of a
+standardized extract of Withania somnifera (Ashwagandha) on depression and
+anxiety symptoms in persons with schizophrenia participating in a randomized,
+placebo-controlled clinical trial. Ann. Clin. Psychiatry 31 (2), 123–129.
+Ghias, U., Abdur, R., Sumaira, G., Muhammad, S., Salma, U., and Ajmal, K. (2013).
+Proximate chemical composition and biological proﬁle of fatty acids of Withania
+somnifera L dunal. J. Med. Plants Res. 7 (27), 2034–2039. doi:10.5897/JMPR2013.5057
+Grover, A., Shandilya, A., Agrawal, V., Bisaria, V. S., and Sundar, D. (2012).
+Computational evidence to inhibition of human acetyl cholinesterase by withanolide
+a for Alzheimer treatment. J. Biomol. Struct. Dyn. 29 (4), 651–662. doi:10.1080/
+07391102.2012.10507408
+Guo, R., Gan, L., Lau, W. B., Yan, Z., Xie, D., Gao, E., et al. (2019). Withaferin A
+prevents myocardial ischemia/reperfusion injury by upregulating AMP-activated
+protein kinase-dependent B-cell lymphoma2 signaling. Circulation J. 83 (8),
+1726–1736. doi:10.1253/circj.CJ-18-1391
+Gupta, A., and Singh, S. (2014). Evaluation of anti-inﬂammatory effect of Withania
+somnifera root on collagen-induced arthritis in rats. Pharm. Biol. 52 (3), 308–320.
+doi:10.3109/13880209.2013.835325
+Gupta, S. K., Jadhav, S., Gohil, D., Panigrahi, G. C., Kaushal, R. K., Gandhi, K., et al.
+(2022). Safety, toxicity and pharmacokinetic assessment of oral Withaferin-A in mice.
+Toxicol. Rep. 9, 1204–1212. doi:10.1016/j.toxrep.2022.05.012
+Hahm, E. R., and Singh, S. V. (2013). Withaferin A-induced apoptosis in human
+breast cancer cells is associated with suppression of inhibitor of apoptosis family protein
+expression. Cancer Lett. 334 (1), 101–108. doi:10.1016/j.canlet.2012.08.026
+Heneka, M. T., Kummer, M. P., Stutz, A., Delekate, A., Schwartz, S., Vieira-Saecker,
+A., et al. (2013). NLRP3 is activated in Alzheimer’s disease and contributes to pathology
+in APP/PS1 mice. Nature 493 (7434), 674–678. doi:10.1038/nature11729
+Jayaprakasam, B., Padmanabhan, K., and Nair, M. G. (2010). Withanamides in
+Withania somnifera fruit protect PC-12 cells from β-amyloid responsible for
+Alzheimer’s disease. Phytotherapy Res. 24 (6), 859–863. doi:10.1002/ptr.3033
+John, J. (2014). Therapeutic potential of Withania somnifera: A report on phyto-
+pharmacological properties. Int. J. Pharm. Sci. Res. 5 (6), 2131–2148. doi:10.13040/
+IJPSR.0975-8232.5(6).2131-48
+Kataria, H., Wadhwa, R., Kaul, S. C., and Kaur, G. (2012). Water extract from the
+leaves of Withania somnifera protect RA differentiated C6 and IMR-32 cells against
+glutamate-induced excitotoxicity. PLOS ONE 7 (5), e37080. doi:10.1371/journal.pone.
+0037080
+Khan, M. A., Ahmed, R. S., Chandra, N., Arora, V. K., and Ali, A. (2019). Invivo,
+extract from Withania somnifera root ameliorates arthritis via regulation of key
+immune mediators of inﬂammation in experimental model of arthritis.
+Antiinﬂamm. Antiallergy Agents Med. Chem. 18 (1), 55–70. doi:10.2174/
+1871523017666181116092934
+Khazal, K. F., Samuel, T., Hill, D. L., and Grubbs, C. J. (2013). Effect of an extract of
+Withania somnifera root on estrogen receptor-positive mammary carcinomas.
+Anticancer Res. 33 (4), 1519–1523.
+Khedgikar, V., Kushwaha, P., Gautam, J., Verma, A., Changkija, B., Kumar, A., et al.
+(2013). Withaferin A: A proteasomal inhibitor promotes healing after injury and exerts
+anabolic effect on osteoporotic bone. Cell Death Dis. 4 (8), e778. doi:10.1038/cddis.
+2013.294
+Koduru, S., Kumar, R., Srinivasan, S., Evers, M. B., and Damodaran, C. (2010). Notch-
+1 inhibition by withaferin-A: A therapeutic target against colon carcinogenesis. Mol.
+Cancer Ther. 9 (1), 202–210. doi:10.1158/1535-7163.MCT-09-0771
+Konar, A., Shah, N., Singh, R., Saxena, N., Kaul, S. C., Wadhwa, R., et al. (2011).
+Protective role of Ashwagandha leaf extract and its component withanone on
+scopolamine-induced changes in the brain and brain-derived cells. PLOS ONE 6
+(11), e27265. doi:10.1371/journal.pone.0027265
+Ku, S. K., Han, M. S., and Bae, J. S. (2014). Withaferin A is an inhibitor of endothelial
+protein C receptor shedding invitro and invivo. Food Chem. Toxicol. 68, 23–29. doi:10.
+1016/j.fct.2014.03.009
+Kuboyama, T., Tohda, C., and Komatsu, K. (2014). Effects of Ashwagandha (roots of
+Withania somnifera) on neurodegenerative diseases. Biol. Pharm. Bull. 37 (6), 892–897.
+doi:10.1248/bpb.b14-00022
+Kumar, P., Singh, R., Nazmi, A., Lakhanpal, D., Kataria, H., and Kaur, G. (2014).
+Glioprotective effects of Ashwagandha leaf extract against lead induced toxicity. BioMed
+Res. Int. 2014, 182029. doi:10.1155/2014/182029
+Kumar, V., Dey, A., Hadimani, M. B., Marcovic, T., and Emerald, M. (2015).
+Chemistry and pharmacology of Withania somnifera: An update. CELLMED 5 (1),
+1.1–1.13. doi:10.5667/tang.2014.0030
+Langade, D., Kanchi, S., Salve, J., Debnath, K., and Ambegaokar, D. (2019). Efﬁcacy
+and safety of ashwagandha (Withania somnifera) root extract in insomnia and anxiety:
+A double-blind, randomized, placebo-controlled study. Cureus 11 (9), e5797. doi:10.
+7759/cureus.5797
+Lavie, D., Glotter, E., and Shvo, Y. (1965). 1371. Constituents of Withania somnifera
+Dun. Part IV. The structure of withaferin A. Journal of the Chemical Society
+Malik, T., Pandey, D. K., and Dogra, N. (2013). Ameliorative potential of aqueous root
+extract of Withania somnifera against paracetamol induced liver damage in mice.
+Pharmacologia 4 (2), 89–94. doi:10.5567/pharmacologia.2013.89.94
+Matsuda, H., Murakami, T., Kishi, A., and Yoshikawa, M. (2001). Structures of
+withanosides I, II, III, IV, V, VI, and VII, new withanolide glycosides, from the roots of
+Indian Withania somnifera DUNAL. and inhibitory activity for tachyphylaxis to
+clonidine in isolated Guinea-pig ileum. inhibitory activity tachyphylaxis clonidine
+Isol. guinea-pig ileum 9 (6), 1499–1507. doi:10.1016/S0968-08960100024-4
+McKenna,M.K.,Gachuki,B.W.,Alhakeem,S.S.,Oben,K.N.,Rangnekar,V.
+M., Gupta, R. C., et al. (2015). Anti-cancer activity of withaferin A in B-cell
+lymphoma. Cancer Biol. Ther. 16 (7), 1088–1098. doi:10.1080/15384047.2015.
+1046651
+Mohanty, I., Arya, D. S., Dinda, A., Talwar, K. K., Joshi, S., and Gupta, S. K. (2004).
+Mechanisms of cardioprotective effect of Withania somnifera in experimentally
+induced myocardial infarction. Basic Clin. Pharmacol. Toxicol. 94 (4), 184–190.
+doi:10.1111/j.1742-7843.2004.pto940405.x
+Mohanty, I. R., Arya, D. S., and Gupta, S. K. (2008). Withania somnifera provides
+cardioprotection and attenuates ischemia–reperfusion induced apoptosis. Clin Nutr 27
+(4), 635–642. doi:10.1016/j.clnu.2008.05.006
+Nabi, M., Tabassum, N., and Ganai, B. A. (2022). Skimmia anquetilia N.P. Taylor and
+airy shaw (rutaceae): A critical appriasal of its ethnobotanical and pharmacological
+activities. Front. Plant Sci. 13, 930687. doi:10.3389/fpls.2022.930687
+Nabi, M., and Tabassum, N. (2022). Role of environmental toxicants on
+neurodegenerative disorders. Front. Toxicol. 4, 837579. doi:10.3389/ftox.2022.837579
+Narayan, M., Zhang, J., Braswell, K., Gibson, C., Zitnyar, A., Lee, D. C., et al. (2015).
+Withaferin A regulates LRRK2 levels by interfering with the Hsp90-Cdc37 chaperone
+complex. Curr. Aging Sci. 8 (3), 259–265. doi:10.2174/1874609808666150520111109
+Nasimi Doost Azgomi, R., Nazemiyeh, H., Sadeghi Bazargani, H., Fazljou, S. M. B.,
+Nejatbakhsh, F., Moini Jazani, A., et al. (2018). Comparative evaluation of the effects of
+Withania somnifera with pentoxifylline on the sperm parameters in idiopathic male
+infertility: A triple-blind randomised clinical trial. Andrologia 50 (7), e13041. doi:10.
+1111/and.13041
+Frontiers in Pharmacology frontiersin.org13
+Bashir et al. 10.3389/fphar.2023.1049334
+Ng, Q. X., Loke, W., Foo, N. X., Tan, W. J., Chan, H. W., Lim, D. Y., et al. (2020). A
+systematic review of the clinical use of Withania somnifera (Ashwagandha) to
+ameliorate cognitive dysfunction. Phytotherapy Res. 34 (3), 583–590. doi:10.1002/ptr.
+6552
+Orrù, A., Marchese, G., Casu, G., Casu, M. A., Kasture, S., Cottiglia, F., et al. (2014).
+Withania somnifera root extract prolongs analgesia and suppresses hyperalgesia in mice
+treated with morphine. Phytomedicine 21 (5), 745–752. doi:10.1016/j.phymed.2013.
+10.021
+Palliyaguru, D. L., Chartoumpekis, D. V., Wakabayashi, N., Skoko, J. J., Yagishita, Y.,
+Singh, S. V., et al. (2016). Withaferin A induces Nrf2-dependent protection against liver
+injury: Role of Keap1-independent mechanisms. Free Radic. Biol. Med. 101, 116–128.
+doi:10.1016/j.freeradbiomed.2016.10.003
+Pandey, A., Bani, S., Dutt, P., Kumar Satti, N., Avtar Suri, K., and Nabi Qazi, G.
+(2018). Multifunctional neuroprotective effect of Withanone, a compound from
+Withania somnifera roots in alleviating cognitive dysfunction. Cytokine 102,
+211–221. doi:10.1016/j.cyto.2017.10.019
+Parihar, S. (2022a). A literature review on pharmacological activities of Withania
+somnifera. Biol. Sci. 02 (1), 147–154. doi:10.55006/biolsciences.2022.2105
+Parihar, S. (2022b). Anti-viral activity of Withania somnifera phytoconstituents
+against corona virus (SARS-COV-2). J. Pharmacovigil. Drug Res. 3 (2), 22–26.
+doi:10.53411/jpadr.2022.3.2.5
+Patel, K., Singh, R. B., and Patel, D. K. (2013). Pharmacological and analytical aspects
+of withaferin A: A concise report of current scientiﬁc literature. Asian Pac.
+J. Reproduction 2 (3), 238–243. doi:10.1016/S2305-0500(13)60154-2
+Patil, D., Gautam, M., Mishra, S., Karupothula, S., Gairola, S., Jadhav, S., et al. (2013).
+Determination of withaferin A and withanolide A in mice plasma using high-
+performance liquid chromatography-tandem mass spectrometry: Application to
+pharmacokinetics after oral administration of Withania somnifera aqueous extract.
+J. Pharm. Biomed. Analysis 80, 203–212. doi:10.1016/j.jpba.2013.03.001
+Paul, S., Chakraborty, S., Anand, U., Dey, S., Nandy, S., Ghorai, M., et al. (2021).
+Withania somnifera (L.) dunal (ashwagandha): A comprehensive review on
+ethnopharmacology, pharmacotherapeutics, biomedicinal and toxicological aspects.
+Biomed. Pharmacother. 143, 112175. doi:10.1016/j.biopha.2021.112175
+Pérez-Carrión, M. D., Posadas, I., Solera, J., and Ceña, V. (2022). LRRK2 and
+proteostasis in Parkinson’s disease. Int. J. Mol. Sci. 23 (12), 6808. doi:10.3390/
+ijms23126808
+Power, F. B., and Salway, A. H. (1911). LIX.—the constituents of Withania somnifera.
+J. Chem. Soc. Trans. 99, 490–507. doi:10.1039/CT9119900490
+Prakash, J., Chouhan, S., Yadav, S. K., Westfall, S., Rai, S. N., and Singh, S. P. (2014).
+Withania somnifera alleviates parkinsonian phenotypes by inhibiting apoptotic
+pathways in dopaminergic neurons. Neurochem. Res. 39 (12), 2527–2536. doi:10.
+1007/s11064-014-1443-7
+Prakash, J., Yadav, S. K., Chouhan, S., and Singh, S. P. (2013). Neuroprotective role of
+Withania somnifera root extract in maneb–paraquat induced mouse model of
+parkinsonism. Neurochem. Res. 38 (5), 972–980. doi:10.1007/s11064-013-1005-4
+Purushotham, P. M., Kim, J. M., Jo, E. K., and Senthil, K. (2017). Withanolides against
+TLR4-activated innate inﬂammatory signalling pathways: A comparative
+computational and experimental study. Phytotherapy Res. 31 (1), 152–163. doi:10.
+1002/ptr.5746
+Rahman, J., Tareq, A. M., Hossain, M. M., Sakib, S. A., Islam, M. N., Ali, M. H., et al.
+(2020). Biological evaluation, DFT calculations and molecular docking studies on the
+antidepressant and cytotoxicity activities of Cycas pectinata buch.-ham. Compounds.
+Ham. Compd. Pharm. 13 (9), 232. doi:10.3390/ph13090232
+Reuland, D. J., Khademi, S., Castle, C. J., Irwin, D. C., McCord, J. M., Miller, B. F., et al.
+(2013). Up-regulation of phase II enzymes through phytochemical activation of
+Nrf2 protects cardiomyocytes against oxidant stress. Free Radic. Biol. Med. 56,
+102–111. doi:10.1016/j.freeradbiomed.2012.11.016
+Roy, R. V., Suman, S., Das, T. P., Luevano, J. E., and Damodaran, C. (2013).
+Withaferin A, a steroidal lactone from Withania somnifera, induces mitotic
+catastrophe and growth arrest in prostate cancer cells. J. Nat. Prod. 76 (10),
+1909–1915. doi:10.1021/np400441f
+Saha, S., Buttari, B., Panieri, E., Profumo, E., and Saso, L. (2020). An overview of
+Nrf2 signaling pathway and its role in inﬂammation. Molecules 25 (22), 5474. doi:10.
+3390/molecules25225474
+Saleem, S., Muhammad, G., Hussain, M. A., Altaf, M., and Bukhari, S. N. A. (2020).
+Withania somnifera L.: Insights into the phytochemical proﬁle, therapeutic potential,
+clinical trials, and future prospective. Iran. J. Basic Med. Sci. 23 (12), 1501–1526. doi:10.
+22038/IJBMS.2020.44254.10378
+Sari, A. N., Bhargava, P., Dhanjal, J. K., Putri, J. F., Radhakrishnan, N., Shefrin, S., et al.
+(2020). Combination of withaferin-A and CAPE provides superior anticancer potency:
+Bioinformatics and experimental evidence to their molecular targets and mechanism of
+action. Cancers 12 (5), 1160. doi:10.3390/cancers12051160
+Sayed, N., Khurana, A., Saiﬁ, M. A., Singh, M., and Godugu, C. (2019). Withaferin A
+reverses bile duct ligation-induced liver ﬁbrosis by modulating extracellular matrix
+deposition: Role of LOXL2/Snail1, vimentin, and NFκB signaling. BioFactors 45 (6),
+959–974. doi:10.1002/biof.1546
+Seth, C., Mas, C., Conod, A., Mueller, J., Siems, K., Kuciak, M., et al. (2016). Long-
+lasting WNT-TCF response blocking and epigenetic modifying activities of
+Withanolide F in human cancer cells. PLOS ONE 11 (12), e0168170. doi:10.1371/
+journal.pone.0168170
+Setty Balakrishnan, A., Nathan, A. A., Kumar, M., Ramamoorthy, S., and Ramia Mothilal, S.
+K. (2017). Withania somnifera targets interleukin-8 and cyclooxygenase-2 in human prostate
+cancer progression. Prostate Int. 5(2),75–83. doi:10.1016/j.prnil.2017.03.002
+Sharma, A. K., Basu, I., and Singh, S. (2018). Efﬁcacy and safety of ashwagandha root
+extract in subclinical hypothyroid patients: A double-blind, randomized placebo-
+controlled trial. J. Altern. Complementary Med. 24 (3), 243–248. doi:10.1089/acm.
+2017.0183
+Sharma, S., Sharma, V. E. E. N. A., Pracheta, S. S., and Sharma, S. H. (2011).
+Therapeutic potential of hydromethanolic root extract of Withania somnifera on
+neurological parameters in Swiss albino mice subjected to lead nitrate. Int. J. Curr.
+Pharm. Res. 3 (2), 52–56.
+Shree, P., Mishra, P., Selvaraj, C., Singh, S. K., Chaube, R., Garg, N., et al. (2022).
+Targeting COVID-19 (SARS-CoV-2) main protease through active phytochemicals of
+ayurvedic medicinal plants–Withania somnifera (Ashwagandha), Tinospora cordifolia
+(Giloy) and Ocimum sanctum (Tulsi)-a molecular docking study. J. Biomol. Struct. Dyn.
+40 (1), 190–203. doi:10.1080/07391102.2020.1810778
+Sikandan, A., Shinomiya, T., and Nagahara, Y. (2018). Ashwagandha root extract
+exerts anti-inﬂammatory effects in HaCaT cells by inhibiting the MAPK/NF-κB
+pathways and by regulating cytokines. Int. J. Mol. Med. 42 (1), 425–434. doi:10.
+3892/ijmm.2018.3608
+Sinadinos, C., Quraishe, S., Sealey, M., Samson, P. B., Mudher, A., and Wyttenbach, A.
+(2013). Low endogenous and chemical induced heat shock protein induction in a
+0N3Rtau-expressing Drosophila larval model of Alzheimer’s disease. J. Alzheimer’s Dis.
+33 (4), 1117–1133. doi:10.3233/JAD-2012-121534
+Soman, S., Korah, P. K., Jayanarayanan, S., Mathew, J., and Paulose, C. S. (2012).
+Oxidative stress induced NMDA receptor alteration leads to spatial memory deﬁcits in
+temporal lobe epilepsy: Ameliorative effects of Withania somnifera and Withanolide A.
+Neurochem. Res. 37 (9), 1915–1927. doi:10.1007/s11064-012-0810-5
+Tandon, N., and Yadav, S. S. (2020). Safety and clinical effectiveness of Withania
+Somnifera (Linn.) Dunal root in human ailments. J. Ethnopharmacol. 255, 112768.
+doi:10.1016/j.jep.2020.112768
+Tewari,D.,Chander,V.,Dhyani,A.,Sahu,S.,Gupta,P.,Patni,P.,etal.(2022).
+Withania somnifera (L.) Dunal: Phytochemistry, structure–activity relationship,
+and anticancer potential. Phytomedicine 98, 153949. doi:10.1016/j.phymed.2022.
+153949
+Tong, X., Zhang, H., and Timmermann, B. N. (2011). Chlorinated withanolides from
+Withania somnifera. Phytochem. Lett. 4 (4), 411–414. doi:10.1016/j.phytol.2011.04.016
+Uddin, Q., Samiulla, L., Singh, V. K., and Jamil, S. S. (2012). Phytochemical and
+pharmacological proﬁle of Withania somnifera dunal: A review. J. Appl. Pharm. Sci.
+2012, 170–175.
+Um, H. J., Min, K. J., Kim, D. E., and Kwon, T. K. (2012). Withaferin A inhibits JAK/
+STAT3 signaling and induces apoptosis of human renal carcinoma Caki cells. Biochem.
+Biophysical Res. Commun. 427 (1), 24–29. doi:10.1016/j.bbrc.2012.08.133
+Usharani, P., Fatima, N., Kumar, C. U., and Kishan, P. V. (2014). Evaluation of a
+highly standardized Withania somnifera extract on endothelial dysfunction and
+biomarkers of oxidative stress in patients with type 2 diabetes mellitus: A
+randomized, double blind, placebo controlled study. Int. J. Ayurveda Pharma Res. 2,
+22–32.
+Vedi, M., Rasool, M., and Sabina, E. P. (2014). Amelioration of bromobenzene
+hepatotoxicity by Withania somnifera pretreatment: Role of mitochondrial oxidative
+stress. Toxicol. Rep. 1, 629–638. doi:10.1016/j.toxrep.2014.08.009
+Vedi, M., and Sabina, E. P. (2016). Assessment of hepatoprotective and
+nephroprotective potential of withaferin A on bromobenzene-induced injury in
+Swiss albino mice: Possible involvement of mitochondrial dysfunction and
+inﬂammation. Cell Biol. Toxicol. 32 (5), 373–390. doi:10.1007/s10565-016-9340-2
+Xia, Y., Wang, P., Yan, N., Gonzalez, F. J., and Yan, T. (2021). Withaferin A alleviates
+fulminant hepatitis by targeting macrophage and NLRP3. Cell Death Dis. 12 (2), 174.
+doi:10.1038/s41419-020-03243-w
+Xia,Y.,Yan,M.,Wang,P.,Hamada,K.,Yan,N.,Hao,H.,etal.(2022).
+Withaferin A in the treatment of liver diseases: Progress and pharmacokinetic
+insights. Drug Metabolism Dispos. Biol. Fate Chem. 50 (5), 685–693. doi:10.1124/
+dmd.121.000455
+Yadav, C. S., Kumar, V., Suke, S. G., Ahmed, R. S., Mediratta, P. K., and Banerjee, B. D.
+(2010). Propoxur-induced acetylcholine esterase inhibition and impairment of
+cognitive function: Attenuation by Withania somnifera. Indian J. Biochem.
+Biophysics 47 (2), 117–120. Available at: http://nopr.niscpr.res.in/handle/123456789/
+8274.
+Zahiruddin, S., Basist, P., Parveen, A., Parveen, R., Khan, W., Gaurav, S., et al. (2020).
+Ashwagandha in brain disorders: A review of recent developments. J. Ethnopharmacol.
+257, 112876. doi:10.1016/j.jep.2020.112876
+Zhao, Y. L., Zhu, R. T., and Sun, Y. L. (2016). Epithelial-mesenchymal transition in
+liver ﬁbrosis. Biomed. Rep. 4 (3), 269–274. doi:10.3892/br.2016.578
+Frontiers in Pharmacology frontiersin.org14
+Bashir et al. 10.3389/fphar.2023.1049334
+Glossary
+AMPA receptor α-Amino-3-hydroxy-5-methyl-4-
+isoxazolepropionic acid receptor
+Aptt activated partial thromboplastin-time
+BDNF brain derived neurotrophic factor
+CHAT choline acetyltransferase
+CHOP CCAAT/enhancer-binding protein homologous protein
+CNS central nervous system
+COX-2 cyclooxygenase-2
+CVS cyclical vomiting syndrome
+DNA deoxyribonucleic acid
+EPCR endothelial protein C receptor
+GC-MS gas chromatography-Mass spectroscopy
+GFAP glial ﬁbrillary acidic protein
+GSH glutathione
+HepG2 hepatocellular carcinoma
+Hsp90 heat shock protein 90
+HUVECs human umbilical vein endothelial cells
+IDE insulin degrading enzyme
+IL-2 interleukin 2
+IL-8 interleukin 8
+LC-MS liquid chromatography-mass spectroscopy
+LPS lipopolysaccharide
+LRRK2 leucine-rich repeat kinase 2
+Mpro main protease
+MPTP 1-methyl-4-phenyl-1,2,3,6 tetrahydropyridine
+mRNA messenger ribonucleic acid
+NF-κB nuclear factor kappa-B
+NHEJ non-homologous end joining
+NMDA N-methyl-D-aspartate
+NMR nuclear magnetic resonance
+PAI-1 plasminogen activator inhibitor type 1
+PD parkinson’s disease
+PT prothrombin time
+ROS reactive oxygen species
+SARS-CoV-2 severe acute respiratory syndrome coronavirus 2
+STAT3 signal transducer and activator of transcription
+TGF transforming growth factor
+TNF tumor necrosis factor
+TPA tissue plasminogen activator
+Frontiers in Pharmacology frontiersin.org15
+Bashir et al. 10.3389/fphar.2023.1049334
